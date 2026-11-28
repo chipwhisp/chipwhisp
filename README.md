@@ -22,4 +22,3 @@
   If there are any freaks in my following don't hesitate to let me know
 
 
-  [join my friends caleb244 themed discord server](https://discord.gg/c4VHjVS8f)

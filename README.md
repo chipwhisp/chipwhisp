@@ -24,7 +24,7 @@
  
  ---
 
- <img width="347" height="343" alt="Screenshot 2026-12-05 192755" src="https://github.com/user-attachments/assets/30bef5ee-a630-4bd2-b10a-cc516d21ef32" />
+ <img width="174" height="170" alt="Screenshot 2026-12-05 192755" src="https://github.com/user-attachments/assets/30bef5ee-a630-4bd2-b10a-cc516d21ef32" />
 
 
 

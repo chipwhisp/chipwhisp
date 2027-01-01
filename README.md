@@ -5,7 +5,6 @@
 <br> 
 <br>
  <p align="center">
- REMAKE SOON
  
 <p></p>
 

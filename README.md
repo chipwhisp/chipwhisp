@@ -56,8 +56,6 @@
   </summary>
   <sup>   
 
- 　I LOVE MY FRIENDS: @twister92　@42-MILES　@bananabread-l　@rocklobs　@neptuenn　@swanchorus　
-
 
 
  

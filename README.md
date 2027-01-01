@@ -15,6 +15,18 @@
 
 
 
+
+<details p align="center">
+
+  <summary>
+ :-)
+  </summary>
+  <sup>   
+
+ 　@twister92　@42-MILES　@bananabread-l　@rocklobs　@neptuenn　@swanchorus　
+
+
+
  
  
  

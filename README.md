@@ -1,12 +1,48 @@
 
+
+
 <p align="center">
-<p align="center">
-<a href="https://hits.sh/github.com/larppool/hits/"><img alt="15" src="https://hits.sh/github.com/larppool/hits.svg?label=detectives&color=787878&labelColor=080808"/></a>
-<br> 
-<br>
- <p align="center">
+
+
+
+⠀<table border="7" align="center">
+<tr align="center"></tr>
+
+
+
+
+  <th>
  
-<p></p>
+
+
+
+   <img width="258" height="140" alt="Screenshot 2027-01-01 021146" src="https://github.com/user-attachments/assets/c26fb56f-072b-451a-84e0-0e1ef4badb6d" />
+
+
+<br>   
+  <br><sup>
+    <a href="https://spiderman-noir.atabook.org/">新BOOK</a> ⠀ ⠀<a href="https://pronouns.cc/@chipwhisp">PRN¹</a> ⠀ ⠀<a href="https://pronouns.cc/@spinneret">PRN²</a> 
+  </th>
+  </table>
+ 
+
+
+ 
+
+ 
+
+
+ 
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -23,7 +59,7 @@
   </summary>
   <sup>   
 
- 　@twister92　@42-MILES　@bananabread-l　@rocklobs　@neptuenn　@swanchorus　
+ 　I LOVE MY FRIENDS: @twister92　@42-MILES　@bananabread-l　@rocklobs　@neptuenn　@swanchorus　
 
 
 
